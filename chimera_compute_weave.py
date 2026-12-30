@@ -9,6 +9,7 @@ Fully self-sustaining closed loop. No external human needed after launch.
 import subprocess
 import time
 import json
+import numpy as np
 import onnxruntime as ort
 from transformers import AutoTokenizer
 from pathlib import Path
